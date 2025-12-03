@@ -1,0 +1,19 @@
+{
+  "name": "labirinto-dos-doces",
+  "version": "1.0.0",
+  "description": "Um jogo web educacional que avalia competencias socioemocionais de criancas atraves de um labirinto magico de doces.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
